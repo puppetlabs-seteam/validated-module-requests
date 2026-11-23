@@ -1,6 +1,6 @@
 # Puppet Forge Validated Module Coverage
 
-_Last updated: 2026-11-16_
+_Last updated: 2026-11-23_
 
 **24/29 requested modules have Validated status.**
 
@@ -8,30 +8,30 @@ _Last updated: 2026-11-16_
 
 | Module | Version | Downloads |
 |--------|---------|-----------|
-| puppet-alternatives | 6.0.0 | 2,140,698 |
-| puppet-archive | 9.0.0 | 93,843,480 |
-| puppet-augeasproviders_core | 5.0.0 | 218,753 |
-| puppet-augeasproviders_sysctl | 4.1.0 | 109,299 |
-| puppet-ca_cert | 4.2.0 | 13,896 |
-| puppet-chrony | 6.0.0 | 584,716 |
-| puppet-cron | 5.0.0 | 2,243,027 |
-| puppet-epel | 6.1.2 | 936,124 |
-| puppet-gitlab | 11.1.0 | 1,180,699 |
-| puppet-gitlab_ci_runner | 7.3.0 | 457,039 |
-| puppet-keepalived | 6.3.0 | 227,973 |
-| puppet-kmod | 5.1.0 | 182,895 |
-| puppet-logrotate | 10.0.0 | 4,089,466 |
-| puppet-nftables | 7.7.0 | 27,712 |
-| puppet-nginx | 8.4.0 | 48,776,744 |
-| puppet-nsswitch | 4.0.0 | 17,649 |
-| puppet-postfix | 7.0.0 | 193,340 |
-| puppet-python | 10.1.0 | 3,404,409 |
-| puppet-selinux | 6.1.0 | 3,462,958 |
-| puppet-squid | 6.0.0 | 497,128 |
-| puppet-systemd | 11.1.0 | 717,104 |
-| puppet-telegraf | 7.3.0 | 385,978 |
-| puppet-unattended_upgrades | 9.2.0 | 1,645,774 |
-| puppet-yum | 8.5.2 | 65,774,809 |
+| puppet-alternatives | 6.0.0 | 2,141,057 |
+| puppet-archive | 9.0.0 | 93,844,882 |
+| puppet-augeasproviders_core | 5.0.0 | 219,304 |
+| puppet-augeasproviders_sysctl | 4.1.0 | 109,691 |
+| puppet-ca_cert | 4.2.0 | 13,945 |
+| puppet-chrony | 6.0.0 | 585,343 |
+| puppet-cron | 5.0.0 | 2,243,351 |
+| puppet-epel | 6.1.2 | 936,740 |
+| puppet-gitlab | 11.1.0 | 1,180,878 |
+| puppet-gitlab_ci_runner | 7.3.0 | 457,190 |
+| puppet-keepalived | 6.3.0 | 228,169 |
+| puppet-kmod | 5.1.0 | 183,314 |
+| puppet-logrotate | 10.0.0 | 4,090,413 |
+| puppet-nftables | 7.7.0 | 27,792 |
+| puppet-nginx | 8.4.0 | 48,777,712 |
+| puppet-nsswitch | 4.0.0 | 17,707 |
+| puppet-postfix | 7.0.0 | 193,718 |
+| puppet-python | 10.1.0 | 3,404,910 |
+| puppet-selinux | 6.1.0 | 3,463,648 |
+| puppet-squid | 6.0.0 | 497,407 |
+| puppet-systemd | 11.1.0 | 718,808 |
+| puppet-telegraf | 7.3.0 | 386,247 |
+| puppet-unattended_upgrades | 9.2.0 | 1,646,218 |
+| puppet-yum | 8.5.2 | 65,775,511 |
 
 ## Not Yet Validated
 
